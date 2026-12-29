@@ -1,0 +1,3 @@
+changelog: |
+  - Fixes `InkWell`, and the buttons built on it, rippling on Enter while disabled.
+version: patch
